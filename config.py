@@ -14,6 +14,10 @@ TEMPLATE_DIR = BASE_DIR / "templates"
 for _d in (DATA_DIR, REPORT_DIR, PROMPT_DIR, TEMPLATE_DIR):
     _d.mkdir(exist_ok=True)
 
+# ─── Cache ─────────────────────────────────────────────────────────────────────
+CACHE_FILE = DATA_DIR / "cache.json"
+CACHE_EXPIRY_HOURS = 24            # เวลาหมดอายุของแคช
+
 # ─── Ollama ────────────────────────────────────────────────────────────────────
 OLLAMA_MODEL = "qwen3.5:4b"        # เปลี่ยนได้ตามโมเดลที่ติดตั้ง
 OLLAMA_TIMEOUT = 120               # วินาที

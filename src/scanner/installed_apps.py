@@ -4,6 +4,7 @@ installed_apps.py — ดึงรายการ Installed Applications
 """
 import winreg
 from typing import Optional
+from src.utils.cache import with_cache
 
 
 UNINSTALL_KEYS = [
@@ -21,6 +22,7 @@ def _get_str(key, name: str) -> Optional[str]:
         return None
 
 
+@with_cache("apps")
 def scan_apps() -> dict:
     """
     อ่าน Installed Apps จาก Registry

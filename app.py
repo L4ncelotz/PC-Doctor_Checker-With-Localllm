@@ -67,29 +67,35 @@ def run_pipeline():
     from src.ai.analyzer               import run_ai_analysis
     from src.report.markdown_report    import generate_markdown
 
+    from src.utils.error_handler       import safe_scan
+
     console.rule("[bold blue]M1 — Scanning", align="left")
 
     raw = {}
     steps = [
-        ("💽  Disk",       scan_disks),
-        ("🗑️   Temp",       scan_temp),
-        ("📥  Downloads",  scan_downloads),
-        ("🚀  Startup",    scan_startup),
-        ("📦  Apps",       scan_apps),
-        ("📋  Event Logs", scan_eventlog),
-        ("🏥  SSD SMART",  scan_smart),
-        ("⚙️   Services",   scan_services),
+        ("💽  Disk",       safe_scan("disk")(scan_disks)),
+        ("🗑️   Temp",       safe_scan("temp")(scan_temp)),
+        ("📥  Downloads",  safe_scan("downloads")(scan_downloads)),
+        ("🚀  Startup",    safe_scan("startup")(scan_startup)),
+        ("📦  Apps",       safe_scan("apps")(scan_apps)),
+        ("📋  Event Logs", safe_scan("logs")(scan_eventlog)),
+        ("🏥  SSD SMART",  safe_scan("smart")(scan_smart)),
+        ("⚙️   Services",   safe_scan("services")(scan_services)),
     ]
 
     for label, fn in steps:
         with console.status(f"[cyan]{label}...", spinner="dots"):
             try:
                 key = label.split()[-1].lower()
-                raw[key] = fn()
-                console.print(f"  [green]✓[/] {label}")
+                res = fn()
+                raw[key] = res
+                if isinstance(res, dict) and res.get("status") == "error":
+                    console.print(f"  [yellow]⚠[/] {label} — {res.get('message')}")
+                else:
+                    console.print(f"  [green]✓[/] {label}")
             except Exception as e:
-                console.print(f"  [yellow]⚠[/] {label} — {e}")
-                raw[key] = {}
+                console.print(f"  [red]✗[/] {label} — {e}")
+                raw[key] = {"status": "error", "message": str(e)}
 
     console.rule("[bold blue]M1 — Normalize & Rule Engine", align="left")
 

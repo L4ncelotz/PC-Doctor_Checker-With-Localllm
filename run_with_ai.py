@@ -29,26 +29,31 @@ from src.scanner.installed_apps    import scan_apps
 from src.scanner.eventlog_scanner  import scan_eventlog
 from src.scanner.smart_scanner     import scan_smart
 from src.scanner.services_scanner  import scan_services
+from src.utils.error_handler       import safe_scan
 
 steps = [
-    ("disk",      scan_disks),
-    ("temp",      scan_temp),
-    ("downloads", scan_downloads),
-    ("startup",   scan_startup),
-    ("apps",      scan_apps),
-    ("logs",      scan_eventlog),
-    ("smart",     scan_smart),
-    ("services",  scan_services),
+    ("disk",      safe_scan("disk")(scan_disks)),
+    ("temp",      safe_scan("temp")(scan_temp)),
+    ("downloads", safe_scan("downloads")(scan_downloads)),
+    ("startup",   safe_scan("startup")(scan_startup)),
+    ("apps",      safe_scan("apps")(scan_apps)),
+    ("logs",      safe_scan("logs")(scan_eventlog)),
+    ("smart",     safe_scan("smart")(scan_smart)),
+    ("services",  safe_scan("services")(scan_services)),
 ]
 
 for key, fn in steps:
     with console.status(f"[cyan]Scanning {key}...", spinner="dots"):
         try:
-            raw[key] = fn()
-            console.print(f"  [green]OK[/] {key}")
+            res = fn()
+            raw[key] = res
+            if isinstance(res, dict) and res.get("status") == "error":
+                console.print(f"  [yellow]WARN[/] {key}: {res.get('message')}")
+            else:
+                console.print(f"  [green]OK[/] {key}")
         except Exception as e:
-            console.print(f"  [yellow]WARN[/] {key}: {e}")
-            raw[key] = {}
+            console.print(f"  [red]ERROR[/] {key}: {e}")
+            raw[key] = {"status": "error", "message": str(e)}
 
 # ─── Step 2: Reduce + Rules ───────────────────────────────────────────────────
 console.print(Rule("[bold]Step 2: Reduce + Rule Engine"))

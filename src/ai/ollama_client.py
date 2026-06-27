@@ -58,6 +58,20 @@ def stop_ollama():
         pass  # ถ้าหยุดไม่ได้ก็ไม่ต้อง panic
 
 
+def check_model_exists() -> bool:
+    """
+    เช็คว่าโมเดล OLLAMA_MODEL ถูกโหลดไว้ในเครื่องหรือไม่
+    """
+    try:
+        from ollama import list as _list
+        models = _list()
+        for m in models.get("models", []):
+            if m.get("name") == OLLAMA_MODEL:
+                return True
+        return False
+    except Exception:
+        return False
+
 def chat(prompt: str) -> str:
     """
     ส่ง prompt ไปยัง Ollama และรับคำตอบกลับ
@@ -65,6 +79,10 @@ def chat(prompt: str) -> str:
     รองรับโมเดล Thinking (qwen3.x) ที่อาจส่ง content ว่าง
     """
     import re
+    
+    if not check_model_exists():
+        return f"_ไม่พบโมเดล '{OLLAMA_MODEL}' ในเครื่อง กรุณาใช้คำสั่ง `ollama run {OLLAMA_MODEL}` ก่อนครับ_"
+
     try:
         from ollama import chat as _chat
         response = _chat(

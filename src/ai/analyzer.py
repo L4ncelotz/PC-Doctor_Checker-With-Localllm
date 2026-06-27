@@ -5,7 +5,7 @@ analyzer.py — AI Analysis Layer พร้อม Safety Net
 import re
 import os
 from config import SYSTEM_PATH_BLACKLIST, OLLAMA_MODEL
-from src.ai.ollama_client import start_ollama, stop_ollama, chat
+from src.ai.ollama_client import start_ollama, stop_ollama, chat, check_model_exists
 from src.ai.prompt_builder import build_prompt
 
 # ─── Safety Net — Pattern ที่ถือว่า AI พูดถึงโฟลเดอร์ระบบ ───────────────────
@@ -70,6 +70,17 @@ def run_ai_analysis(result: dict, skip_ai: bool = False) -> dict:
                 result["ai_summary"] = "_ไม่สามารถเริ่ม Ollama ได้ — ข้าม AI Analysis_"
                 result["ai_safety_blocked"] = False
                 return result
+
+        # ตรวจสอบว่าโมเดลที่กำหนดมีในเครื่องหรือไม่
+        if not check_model_exists():
+            from rich.console import Console
+            console = Console()
+            console.print(f"  [bold red]✗ ไม่พบโมเดล '{OLLAMA_MODEL}' ในเครื่อง[/]")
+            console.print(f"  [yellow]⚠ กรุณารัน `ollama run {OLLAMA_MODEL}` หรือแก้ config.py[/]")
+            
+            result["ai_summary"] = f"_ไม่พบโมเดล '{OLLAMA_MODEL}' — ทำงานในโหมดไม่มี AI_"
+            result["ai_safety_blocked"] = False
+            return result
 
         prompt = build_prompt(result)
         print(f"  [AI] กำลังวิเคราะห์ด้วย {OLLAMA_MODEL}...")

@@ -1,4 +1,4 @@
-# AI-PC-Doctor IMPLEMENT.md (v1)
+# AI-PC-Doctor IMPLEMENT.md (v2.0 - Production Architecture)
 
 ## Vision
 
@@ -43,9 +43,14 @@
 - **Throttle OS.Walk:** จำกัดความลึกของการสแกนโฟลเดอร์ และอาจใส่ `time.sleep()` เล็กน้อยเพื่อไม่ให้ I/O ทำเครื่องค้าง
 - **Lazy Load Ollama:** Start service ของ Ollama เฉพาะตอนที่สแกนเสร็จและเริ่มวิเคราะห์เท่านั้น
 - **Async / Multi-threading:** ใช้ Threading หรือ Async ช่วยในการสแกนพร้อมแสดง Progress bar ด้วย `rich`
+- **Caching System:** สแกนเนอร์ที่ไม่เปลี่ยนแปลงบ่อย (เช่น Installed Apps, System Info) จะถูก Cache ไว้ใน `data/cache.json` (24 ชม.) เพื่อประหยัดเวลาและ CPU
 
 ### 4. Privilege & UAC
 - **UAC Elevation:** โปรแกรมต้องเช็คสิทธิ์ Admin ตั้งแต่เริ่มรัน ถ้าไม่มีให้ใช้ `ShellExecuteW` เพื่อขอสิทธิ์ UAC ทันที (จำเป็นสำหรับ Event Logs, SMART, Services)
+
+### 5. Error Handling & Graceful Degradation
+- **Scanner Error Handling:** หากโมดูลไหนทำงานล้มเหลว (เช่น ดึง SMART ข้อมูลไม่ครบ) จะรวบรวมและแจ้งเตือนผ่าน Report ในรูปแบบ `{"status": "error", "message": "..."}` โดยที่โปรแกรมจะไม่ Crash
+- **Ollama Fallback:** มีระบบตรวจสอบว่าโมเดล `OLLAMA_MODEL` ถูกติดตั้งในเครื่องหรือไม่ ถ้าไม่มีจะแจ้งเตือนและ Fallback ไปเป็นโหมดไม่มี AI อัตโนมัติ
 
 ## Folder Structure
 

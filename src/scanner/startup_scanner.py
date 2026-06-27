@@ -4,8 +4,10 @@ startup_scanner.py — ดึงรายการ Startup Items
 """
 import subprocess
 import json
+from src.utils.cache import with_cache
 
 
+@with_cache("startup")
 def scan_startup() -> dict:
     """
     ดึง Startup Items จาก CIM (Win32_StartupCommand)
