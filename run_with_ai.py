@@ -92,12 +92,16 @@ console.print(result.get("ai_summary", "_ไม่มี AI Output_"))
 console.print(Rule("[bold]Step 4: Report"))
 
 from src.report.markdown_report import generate_markdown
-report_path = generate_markdown(result)
-console.print(f"\n  [bold green]Report saved:[/] {report_path}")
-console.print(f"  [bold green]Latest:      [/] {report_path.parent / 'latest.md'}")
+from src.report.html_report     import generate_html
+
+report_md_path = generate_markdown(result)
+report_html_path = generate_html(result)
+
+console.print(f"\n  [bold green]Report saved:[/] {report_html_path}")
+console.print(f"  [bold green]Latest:      [/] {report_html_path.parent / 'latest.html'}")
 
 console.print(Panel(
-    f"[bold green]Done![/]  Score: [bold]{score}/100[/] — {grade}\nReport: [cyan]{report_path}[/]",
+    f"[bold green]Done![/]  Score: [bold]{score}/100[/] — {grade}\nReport: [cyan]{report_html_path}[/]",
     border_style="green",
     title="AI-PC-Doctor Complete"
 ))

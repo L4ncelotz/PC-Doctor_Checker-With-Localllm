@@ -66,6 +66,7 @@ def run_pipeline():
     from src.rules.engine              import run_rules
     from src.ai.analyzer               import run_ai_analysis
     from src.report.markdown_report    import generate_markdown
+    from src.report.html_report        import generate_html
 
     from src.utils.error_handler       import safe_scan
 
@@ -111,12 +112,14 @@ def run_pipeline():
     result = run_ai_analysis(result)
 
     console.rule("[bold blue]M3 — Report", align="left")
-    report_path = generate_markdown(result)
-    console.print(f"\n  [bold green]✓ Report saved:[/] {report_path}\n")
+    report_md_path = generate_markdown(result)
+    report_html_path = generate_html(result)
+    console.print(f"\n  [bold green]✓ Markdown Report:[/] {report_md_path}")
+    console.print(f"  [bold green]✓ HTML Report:    [/] {report_html_path}\n")
 
     console.print(Panel(
         f"[bold green]Done![/] Health Score: [bold]{result['total_score']}/100[/]\n"
-        f"Report: [cyan]{report_path}[/]",
+        f"Report: [cyan]{report_html_path}[/]",
         border_style="green",
         title="AI-PC-Doctor Complete"
     ))

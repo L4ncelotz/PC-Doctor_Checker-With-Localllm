@@ -1,10 +1,10 @@
 {
-  "total_score": 59,
-  "grade": "D — Poor",
+  "total_score": 67,
+  "grade": "C — Fair",
   "scores": {
     "storage": 0,
     "startup": 7,
-    "ram": 7,
+    "ram": 15,
     "cpu": 10,
     "ssd_health": 20,
     "windows_health": 10,
@@ -13,16 +13,15 @@
   "issues": [
     "🔴 C:\\ มีพื้นที่ว่างเหลือแค่ 7.1% (วิกฤต!)",
     "🟡 Startup items มี 24 รายการ (มากกว่าปกติ)",
-    "🟡 RAM ใช้งาน 83.9% (สูง)",
     "🟡 Services ที่ควรตรวจสอบ: DiagTrack, WSearch"
   ],
   "summary": {
     "system": {
-      "cpu_pct": 18.7,
+      "cpu_pct": 17.4,
       "ram_total_gb": 16.9,
-      "ram_used_gb": 14.2,
-      "ram_free_gb": 2.7,
-      "ram_pct": 83.9,
+      "ram_used_gb": 9.8,
+      "ram_free_gb": 7.0,
+      "ram_pct": 58.4,
       "cpu_count": 12
     },
     "disks": [
@@ -30,8 +29,8 @@
         "drive": "C:\\",
         "fstype": "NTFS",
         "total_gb": 230.85,
-        "used_gb": 214.48,
-        "free_gb": 16.37,
+        "used_gb": 214.55,
+        "free_gb": 16.3,
         "free_pct": 7.1,
         "status": "critical"
       },
@@ -46,8 +45,8 @@
       }
     ],
     "temp": {
-      "total_size_gb": 2.45,
-      "file_count": 1297
+      "total_size_gb": 2.484,
+      "file_count": 1302
     },
     "downloads": {
       "old_count": 5,
@@ -274,5 +273,5 @@
       ]
     }
   },
-  "scanned_at": "2026-06-27T20:48:27"
+  "scanned_at": "2026-06-27T21:04:42"
 }

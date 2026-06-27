@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-PC-Doctor Health Report</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --panel-bg: rgba(30, 41, 59, 0.7);
+            --panel-border: rgba(255, 255, 255, 0.1);
+            --accent-blue: #3b82f6;
+            --accent-green: #10b981;
+            --accent-yellow: #f59e0b;
+            --accent-red: #ef4444;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            background-image: 
+                radial-gradient(at 0% 0%, hsla(253,16%,7%,1) 0, transparent 50%), 
+                radial-gradient(at 50% 0%, hsla(225,39%,30%,0.2) 0, transparent 50%), 
+                radial-gradient(at 100% 0%, hsla(339,49%,30%,0.2) 0, transparent 50%);
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            background: -webkit-linear-gradient(45deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .meta-info {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Glassmorphism Panel */
+        .panel {
+            background: var(--panel-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--panel-border);
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            animation: fadeInUp 0.8s ease-out backwards;
+        }
+
+        .panel-delay-1 { animation-delay: 0.1s; }
+        .panel-delay-2 { animation-delay: 0.2s; }
+        .panel-delay-3 { animation-delay: 0.3s; }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--panel-border);
+            padding-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Score Display */
+        .score-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+
+        .score-circle {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            font-weight: 700;
+            border: 8px solid;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3) inset;
+        }
+
+        .score-excellent { border-color: var(--accent-green); color: var(--accent-green); text-shadow: 0 0 10px rgba(16,185,129,0.5); }
+        .score-good { border-color: var(--accent-blue); color: var(--accent-blue); text-shadow: 0 0 10px rgba(59,130,246,0.5); }
+        .score-fair { border-color: var(--accent-yellow); color: var(--accent-yellow); text-shadow: 0 0 10px rgba(245,158,11,0.5); }
+        .score-poor { border-color: var(--accent-red); color: var(--accent-red); text-shadow: 0 0 10px rgba(239,68,68,0.5); }
+
+        .grade { font-size: 1.2rem; font-weight: 600; margin-top: 5px; }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            padding: 12px 16px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        th {
+            color: var(--text-muted);
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        tr:last-child td { border-bottom: none; }
+        
+        tr:hover td { background-color: rgba(255,255,255,0.02); }
+
+        /* Issues List */
+        .issue-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .issue-list li {
+            padding: 12px 16px;
+            margin-bottom: 8px;
+            background: rgba(239, 68, 68, 0.1);
+            border-left: 4px solid var(--accent-red);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .issue-list li.warning {
+            background: rgba(245, 158, 11, 0.1);
+            border-left-color: var(--accent-yellow);
+        }
+
+        /* AI Markdown */
+        .ai-content {
+            line-height: 1.6;
+            color: #cbd5e1;
+        }
+        
+        .ai-content h1, .ai-content h2, .ai-content h3 { color: white; border: none; }
+        .ai-content ul { padding-left: 20px; }
+        .ai-content li { margin-bottom: 8px; }
+        .ai-content strong { color: white; }
+        .ai-content blockquote {
+            border-left: 4px solid var(--accent-yellow);
+            background: rgba(245,158,11,0.1);
+            margin: 0;
+            padding: 12px 16px;
+            border-radius: 4px;
+        }
+
+        /* Tags */
+        .tag {
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            display: inline-block;
+        }
+        .tag-red { background: rgba(239,68,68,0.2); color: #fca5a5; }
+        .tag-yellow { background: rgba(245,158,11,0.2); color: #fcd34d; }
+        .tag-green { background: rgba(16,185,129,0.2); color: #6ee7b7; }
+        .tag-gray { background: rgba(148,163,184,0.2); color: #cbd5e1; }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>🏥 AI-PC-Doctor Health Report</h1>
+        <div class="meta-info">
+            Scan Date: 2026-06-27 21:04:43 &nbsp;|&nbsp; AI Model: Ollama
+        </div>
+    </header>
+
+    <!-- Score Panel -->
+    <div class="panel">
+        <h2>📊 Overall Health Score</h2>
+        <div class="score-container">
+            
+            
+            
+            
+            <div class="score-circle score-fair">
+                <div>67</div>
+                <div class="grade">C — Fair</div>
+            </div>
+            
+            <div style="flex: 1;">
+                <table>
+                    <tr>
+                        <th>Category</th>
+                        <th>Score</th>
+                        <th>Max</th>
+                    </tr>
+                    
+                    <tr>
+                        <td style="text-transform: capitalize;">storage</td>
+                        <td>
+                            <span class="tag tag-red">
+                                0
+                            </span>
+                        </td>
+                        <td>20</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="text-transform: capitalize;">startup</td>
+                        <td>
+                            <span class="tag tag-yellow">
+                                7
+                            </span>
+                        </td>
+                        <td>15</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="text-transform: capitalize;">ram</td>
+                        <td>
+                            <span class="tag tag-green">
+                                15
+                            </span>
+                        </td>
+                        <td>15</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="text-transform: capitalize;">cpu</td>
+                        <td>
+                            <span class="tag tag-green">
+                                10
+                            </span>
+                        </td>
+                        <td>10</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="text-transform: capitalize;">ssd health</td>
+                        <td>
+                            <span class="tag tag-green">
+                                20
+                            </span>
+                        </td>
+                        <td>20</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="text-transform: capitalize;">windows health</td>
+                        <td>
+                            <span class="tag tag-green">
+                                10
+                            </span>
+                        </td>
+                        <td>10</td>
+                    </tr>
+                    
+                    <tr>
+                        <td style="text-transform: capitalize;">security</td>
+                        <td>
+                            <span class="tag tag-yellow">
+                                5
+                            </span>
+                        </td>
+                        <td>10</td>
+                    </tr>
+                    
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Panel -->
+    <div class="panel panel-delay-1">
+        <h2>🤖 AI Analysis & Recommendations</h2>
+        <div class="ai-content">
+            
+                <p><em>ไม่พบโมเดล 'qwen3.5:4b' — ทำงานในโหมดไม่มี AI</em></p>
+            
+        </div>
+    </div>
+
+    <!-- Issues Panel -->
+    
+    <div class="panel panel-delay-2">
+        <h2>⚠️ Identified Issues</h2>
+        <ul class="issue-list">
+            
+            <li class="error">
+                🔴 C:\ มีพื้นที่ว่างเหลือแค่ 7.1% (วิกฤต!)
+            </li>
+            
+            <li class="warning">
+                🟡 Startup items มี 24 รายการ (มากกว่าปกติ)
+            </li>
+            
+            <li class="warning">
+                🟡 Services ที่ควรตรวจสอบ: DiagTrack, WSearch
+            </li>
+            
+        </ul>
+    </div>
+    
+
+    <!-- Storage Panel -->
+    <div class="panel panel-delay-3">
+        <h2>💽 Storage Details</h2>
+        <table>
+            <tr>
+                <th>Drive</th>
+                <th>Used (GB)</th>
+                <th>Free (GB)</th>
+                <th>Free %</th>
+                <th>Status</th>
+            </tr>
+            
+        </table>
+        
+        <div style="margin-top: 16px; font-size: 0.9rem; color: var(--text-muted);">
+            Temp Files: <strong>0.0 GB</strong> (0 files)
+        </div>
+    </div>
+
+    <!-- System Info Panel -->
+    <div class="panel panel-delay-3">
+        <h2>🚀 System & Startup</h2>
+        <p style="margin-top: 0; color: var(--text-muted);">
+            <strong>RAM Usage:</strong> 0.0% &nbsp;|&nbsp;
+            <strong>CPU Usage:</strong> 0.0% &nbsp;|&nbsp;
+            <strong>Startup Items:</strong> 0
+        </p>
+        
+        <div style="display: flex; gap: 20px; margin-top: 16px;">
+            <div style="flex: 1;">
+                <h3 style="font-size: 1rem; margin-bottom: 10px; color: var(--text-muted);">Top Heavy Startup Items</h3>
+                <div style="background: rgba(0,0,0,0.2); padding: 12px; border-radius: 8px; font-size: 0.85rem; max-height: 150px; overflow-y: auto;">
+                    
+                    
+                </div>
+            </div>
+            
+            <div style="flex: 1;">
+                <h3 style="font-size: 1rem; margin-bottom: 10px; color: var(--text-muted);">Suspicious Services</h3>
+                <div style="background: rgba(0,0,0,0.2); padding: 12px; border-radius: 8px; font-size: 0.85rem; max-height: 150px; overflow-y: auto;">
+                    
+                        <div style="color: #6ee7b7;">✓ No suspicious services found running.</div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
