@@ -1,0 +1,1874 @@
+[
+    {
+        "Name":  "Streamlabs Desktop 1.13.1",
+        "Version":  "1.13.1"
+    },
+    {
+        "Name":  "Audacity 3.7.5",
+        "Version":  "3.7.5"
+    },
+    {
+        "Name":  "AutoHotkey",
+        "Version":  "2.0.19"
+    },
+    {
+        "Name":  "Bitdefender Agent",
+        "Version":  "27.1.1.41"
+    },
+    {
+        "Name":  "Cheat Engine 7.5",
+        "Version":  null
+    },
+    {
+        "Name":  "Clownfish Voice Changer",
+        "Version":  null
+    },
+    {
+        "Name":  "CPUID CPU-Z 2.06",
+        "Version":  "2.06"
+    },
+    {
+        "Name":  "CPUID HWMonitor 1.56",
+        "Version":  "1.56"
+    },
+    {
+        "Name":  "CrystalDiskInfo 9.4.4",
+        "Version":  "9.4.4"
+    },
+    {
+        "Name":  "Office 16 Click-to-Run Extensibility Component",
+        "Version":  "16.0.20026.20076"
+    },
+    {
+        "Name":  "Denuvo Anti-Cheat",
+        "Version":  "6.9.1.3668"
+    },
+    {
+        "Name":  "Docker Desktop",
+        "Version":  "4.52.0"
+    },
+    {
+        "Name":  "Intel(R) Wireless Bluetooth(R)",
+        "Version":  "24.10.0.4"
+    },
+    {
+        "Name":  "Equalizer APO",
+        "Version":  "1.4.2"
+    },
+    {
+        "Name":  "Microsoft GameInput",
+        "Version":  "3.3.221.0"
+    },
+    {
+        "Name":  "MySQL Workbench 8.0 CE",
+        "Version":  "8.0.38"
+    },
+    {
+        "Name":  "FM Genie Scout 24 version 1.0 24.4.2 beta 15",
+        "Version":  "1.0 24.4.2 beta 15"
+    },
+    {
+        "Name":  "Epic Online Services",
+        "Version":  "4.3.0"
+    },
+    {
+        "Name":  "Microsoft.NET.Workload.Emscripten.net7.Manifest (x64)",
+        "Version":  "72.56.53443"
+    },
+    {
+        "Name":  "Git",
+        "Version":  "2.45.2"
+    },
+    {
+        "Name":  "Microsoft.NET.Sdk.Maui.Manifest-8.0.100 (x64)",
+        "Version":  "8.0.3"
+    },
+    {
+        "Name":  "Grass",
+        "Version":  "6.1.2"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.4148",
+        "Version":  "9.0.30729.4148"
+    },
+    {
+        "Name":  "Hack Fonts version 1.6.0",
+        "Version":  "1.6.0"
+    },
+    {
+        "Name":  "AcerSense Config",
+        "Version":  "5.0.1844"
+    },
+    {
+        "Name":  "Minecraft Launcher",
+        "Version":  "2.0.0.0"
+    },
+    {
+        "Name":  "Blackmagic RAW Common Components",
+        "Version":  "5.1"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2010  x64 Redistributable - 10.0.40219",
+        "Version":  "10.0.40219"
+    },
+    {
+        "Name":  "Microsoft.NET.Workload.Emscripten.Current.Manifest (x64)",
+        "Version":  "72.56.53443"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2005 Redistributable (x64)",
+        "Version":  "8.0.61000"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2013 x86 Minimum Runtime - 12.0.40664",
+        "Version":  "12.0.40664"
+    },
+    {
+        "Name":  "Intel(R) Graphics Software \u0026 Drivers",
+        "Version":  "1.0.1254.0"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2010  x86 Redistributable - 10.0.40219",
+        "Version":  "10.0.40219"
+    },
+    {
+        "Name":  "Microsoft Windows Desktop Targeting Pack - 8.0.28 (x64)",
+        "Version":  "64.112.53617"
+    },
+    {
+        "Name":  "Windows Subsystem for Linux",
+        "Version":  "2.2.4.0"
+    },
+    {
+        "Name":  "Microsoft.NET.Workload.Mono.Toolchain.Current.Manifest (x64)",
+        "Version":  "72.0.53536"
+    },
+    {
+        "Name":  "Windows SDK AddOn",
+        "Version":  "10.1.0.0"
+    },
+    {
+        "Name":  "MySQL Shell",
+        "Version":  "9.0.0"
+    },
+    {
+        "Name":  "Microsoft Visual Studio Setup WMI Provider",
+        "Version":  "3.7.2182.35401"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.50.35710",
+        "Version":  "14.50.35710"
+    },
+    {
+        "Name":  "Notepad++ (64-bit x64)",
+        "Version":  "8.5.3"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2022 X86 Additional Runtime - 14.44.35211",
+        "Version":  "14.44.35211"
+    },
+    {
+        "Name":  "Microsoft 365 Apps for enterprise - en-us",
+        "Version":  "16.0.20026.20182"
+    },
+    {
+        "Name":  "Microsoft .NET AppHost Pack - 8.0.28 (x64_x86)",
+        "Version":  "64.112.53549"
+    },
+    {
+        "Name":  "Microsoft OneDrive",
+        "Version":  "26.098.0524.0004"
+    },
+    {
+        "Name":  "Microsoft OneNote - en-us",
+        "Version":  "16.0.20026.20182"
+    },
+    {
+        "Name":  "Microsoft .NET Toolset 9.0.118 (x64)",
+        "Version":  "36.15.38785"
+    },
+    {
+        "Name":  "Microsoft ASP.NET Core 8.0.28 Shared Framework (x64)",
+        "Version":  "8.0.28.26269"
+    },
+    {
+        "Name":  "Parsec Virtual Display Driver",
+        "Version":  "0.45.0.0"
+    },
+    {
+        "Name":  "Parsec Virtual USB Adapter Driver",
+        "Version":  "0.3.10.0"
+    },
+    {
+        "Name":  "Resanance",
+        "Version":  "2.7.1"
+    },
+    {
+        "Name":  "Peace",
+        "Version":  "1.6.8.10"
+    },
+    {
+        "Name":  "ReaPlugs/x64",
+        "Version":  null
+    },
+    {
+        "Name":  "Intel(R) Extreme Tuning Utility",
+        "Version":  "7.14.2.67"
+    },
+    {
+        "Name":  "Intel(R) Extreme Tuning Utility",
+        "Version":  "7.14.2.67"
+    },
+    {
+        "Name":  "Riot Vanguard",
+        "Version":  null
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2013 x64 Minimum Runtime - 12.0.40664",
+        "Version":  "12.0.40664"
+    },
+    {
+        "Name":  "Counter-Strike",
+        "Version":  null
+    },
+    {
+        "Name":  "Forza Horizon 4",
+        "Version":  null
+    },
+    {
+        "Name":  "Epic Games Launcher Prerequisites (x64)",
+        "Version":  "1.0.0.0"
+    },
+    {
+        "Name":  "Stardew Valley",
+        "Version":  null
+    },
+    {
+        "Name":  "Counter-Strike:Global Offensive",
+        "Version":  null
+    },
+    {
+        "Name":  "Microsoft .NET Targeting Pack - 8.0.28 (x64)",
+        "Version":  "64.112.53549"
+    },
+    {
+        "Name":  "Dota 2",
+        "Version":  null
+    },
+    {
+        "Name":  "Microsoft .NET 8.0 Templates 8.0.422 (x64)",
+        "Version":  "32.15.6107"
+    },
+    {
+        "Name":  "Microsoft .NET Host FX Resolver - 6.0.36 (x64)",
+        "Version":  "48.144.23141"
+    },
+    {
+        "Name":  "SumatraPDF",
+        "Version":  "3.6.1"
+    },
+    {
+        "Name":  "Microsoft.NET.Sdk.iOS.Manifest-8.0.100 (x64)",
+        "Version":  "17.0.8478"
+    },
+    {
+        "Name":  "TreeSize V9.0.3",
+        "Version":  "9.0.3"
+    },
+    {
+        "Name":  "Java(TM) SE Development Kit 17.0.8 (64-bit)",
+        "Version":  "17.0.8.0"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.44.35211",
+        "Version":  "14.44.35211"
+    },
+    {
+        "Name":  "Moonlight Game Streaming Client",
+        "Version":  "6.1.0.0"
+    },
+    {
+        "Name":  "Moonlight Game Streaming Client",
+        "Version":  "6.1.0.0"
+    },
+    {
+        "Name":  "playit",
+        "Version":  "0.15.13"
+    },
+    {
+        "Name":  "Microsoft Windows Desktop Runtime - 8.0.28 (x86)",
+        "Version":  "64.112.53617"
+    },
+    {
+        "Name":  "Microsoft Windows Desktop Runtime - 8.0.28 (x86)",
+        "Version":  "8.0.28.36119"
+    },
+    {
+        "Name":  "VBCABLE, The Virtual Audio Cable",
+        "Version":  null
+    },
+    {
+        "Name":  "Essential Mod Installer",
+        "Version":  "2.0.9"
+    },
+    {
+        "Name":  "Microsoft.NET.Sdk.Aspire.Manifest-8.0.100 (x64)",
+        "Version":  "64.0.5426"
+    },
+    {
+        "Name":  "Microsoft Windows Desktop Runtime - 9.0.17 (x64)",
+        "Version":  "72.68.53601"
+    },
+    {
+        "Name":  "Microsoft Windows Desktop Runtime - 9.0.17 (x64)",
+        "Version":  "9.0.17.36118"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161",
+        "Version":  "9.0.30729.6161"
+    },
+    {
+        "Name":  "Adobe Refresh Manager",
+        "Version":  "1.8.0"
+    },
+    {
+        "Name":  "Microsoft .NET Toolset 8.0.422 (x64)",
+        "Version":  "32.15.38875"
+    },
+    {
+        "Name":  "VLC media player",
+        "Version":  "3.0.23"
+    },
+    {
+        "Name":  "Intel Driver \u0026\u0026 Support Assistant",
+        "Version":  "26.1.0.2"
+    },
+    {
+        "Name":  "Microsoft.NET.Workload.Emscripten.net6.Manifest (x64)",
+        "Version":  "72.56.53443"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.6161",
+        "Version":  "9.0.30729.6161"
+    },
+    {
+        "Name":  "Documentation Manager",
+        "Version":  "24.20.0.4"
+    },
+    {
+        "Name":  "WinRAR 6.10 (64-bit)",
+        "Version":  "6.10.0"
+    },
+    {
+        "Name":  "Mumble (client)",
+        "Version":  "1.5.735"
+    },
+    {
+        "Name":  "Windows Subsystem for Linux Update",
+        "Version":  "5.10.102.1"
+    },
+    {
+        "Name":  "Microsoft ASP.NET Core 8.0.28 Shared Framework (x86)",
+        "Version":  "8.0.28.26269"
+    },
+    {
+        "Name":  "Microsoft.NET.Sdk.macOS.Manifest-8.0.100 (x64)",
+        "Version":  "14.0.8478"
+    },
+    {
+        "Name":  "Microsoft .NET Host - 6.0.36 (x64)",
+        "Version":  "48.144.23141"
+    },
+    {
+        "Name":  "MiniTool Partition Wizard Free 12.9",
+        "Version":  "12.9"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.61030",
+        "Version":  "11.0.61030"
+    },
+    {
+        "Name":  "Microsoft.NET.Workload.Mono.Toolchain.net7.Manifest (x64)",
+        "Version":  "72.0.53536"
+    },
+    {
+        "Name":  "Microsoft ASP.NET Core 8.0.28 Targeting Pack (x64)",
+        "Version":  "8.0.28.26269"
+    },
+    {
+        "Name":  "Microsoft .NET AppHost Pack - 8.0.28 (x64_arm64)",
+        "Version":  "64.112.53549"
+    },
+    {
+        "Name":  "Microsoft .NET Host - 8.0.28 (x86)",
+        "Version":  "64.112.53549"
+    },
+    {
+        "Name":  "MySQL Server 9.0",
+        "Version":  "9.0.0"
+    },
+    {
+        "Name":  "Bonjour",
+        "Version":  "3.1.0.1"
+    },
+    {
+        "Name":  "Microsoft.NET.Sdk.tvOS.Manifest-8.0.100 (x64)",
+        "Version":  "17.0.8478"
+    },
+    {
+        "Name":  "Microsoft ASP.NET Core 7.0.20 Shared Framework (x64)",
+        "Version":  "7.0.20.24269"
+    },
+    {
+        "Name":  "Free Download Manager",
+        "Version":  "6.34.0.6878"
+    },
+    {
+        "Name":  "Microsoft ASP.NET Core 9.0.17 Shared Framework (x64)",
+        "Version":  "9.0.17.26269"
+    },
+    {
+        "Name":  "Intel? Graphics Software",
+        "Version":  "26.18.2353.2"
+    },
+    {
+        "Name":  "Intel? Graphics Software",
+        "Version":  "26.18.2353.2"
+    },
+    {
+        "Name":  "Microsoft.NET.Workload.Mono.Toolchain.net6.Manifest (x64)",
+        "Version":  "72.0.53536"
+    },
+    {
+        "Name":  "Microsoft.NET.Sdk.Android.Manifest-8.0.100 (x64)",
+        "Version":  "34.0.43"
+    },
+    {
+        "Name":  "Microsoft Windows Desktop Runtime - 10.0.5 (x64)",
+        "Version":  "80.20.50175"
+    },
+    {
+        "Name":  "Allgemeine Runtime Files (x86)",
+        "Version":  "1.0.5.1"
+    },
+    {
+        "Name":  "Microsoft .NET Runtime - 8.0.28 (x64)",
+        "Version":  "64.112.53549"
+    },
+    {
+        "Name":  "Acer Jumpstart",
+        "Version":  "3.5.22220.20"
+    },
+    {
+        "Name":  "Intel(R) Chipset Device Software",
+        "Version":  "10.1.18950.8298"
+    },
+    {
+        "Name":  "Intel(R) Chipset Device Software",
+        "Version":  "10.1.18950.8298"
+    },
+    {
+        "Name":  "User Experience Improvement Program Service",
+        "Version":  "5.00.3014"
+    },
+    {
+        "Name":  "User Experience Improvement Program Service",
+        "Version":  "5.0.3014"
+    },
+    {
+        "Name":  "Teams Machine-Wide Installer",
+        "Version":  "1.6.0.22378"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2013 x64 Additional Runtime - 12.0.40664",
+        "Version":  "12.0.40664"
+    },
+    {
+        "Name":  "Microsoft.NET.Sdk.MacCatalyst.Manifest-8.0.100 (x64)",
+        "Version":  "17.0.8478"
+    },
+    {
+        "Name":  "Tailscale",
+        "Version":  "1.98.4"
+    },
+    {
+        "Name":  "Microsoft .NET Runtime - 10.0.5 (x64)",
+        "Version":  "80.20.50175"
+    },
+    {
+        "Name":  "Node.js",
+        "Version":  "20.15.1"
+    },
+    {
+        "Name":  "Microsoft .NET Runtime - 10.0.9 (x64)",
+        "Version":  "80.36.53633"
+    },
+    {
+        "Name":  "Microsoft Windows Desktop Runtime - 6.0.36 (x64)",
+        "Version":  "48.144.23186"
+    },
+    {
+        "Name":  "Microsoft Windows Desktop Runtime - 6.0.36 (x64)",
+        "Version":  "6.0.36.34217"
+    },
+    {
+        "Name":  "Microsoft .NET Host - 8.0.28 (x64)",
+        "Version":  "64.112.53549"
+    },
+    {
+        "Name":  "Microsoft .NET Host FX Resolver - 8.0.28 (x86)",
+        "Version":  "64.112.53549"
+    },
+    {
+        "Name":  "Microsoft .NET 9.0 Templates 9.0.118 (x64)",
+        "Version":  "36.15.22401"
+    },
+    {
+        "Name":  "Microsoft .NET AppHost Pack - 9.0.17 (x64_arm64)",
+        "Version":  "72.68.53536"
+    },
+    {
+        "Name":  "ZeroTier One",
+        "Version":  "1.16.1"
+    },
+    {
+        "Name":  "ZeroTier One",
+        "Version":  "1.16.1"
+    },
+    {
+        "Name":  "Microsoft .NET Standard Targeting Pack - 2.1.0 (x64)",
+        "Version":  "24.0.28113"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2012 x86 Additional Runtime - 11.0.61030",
+        "Version":  "11.0.61030"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2005 Redistributable",
+        "Version":  "8.0.61001"
+    },
+    {
+        "Name":  "Java(TM) SE Development Kit 21.0.10 (64-bit)",
+        "Version":  "21.0.10.0"
+    },
+    {
+        "Name":  "Microsoft .NET AppHost Pack - 9.0.17 (x64_x86)",
+        "Version":  "72.68.53536"
+    },
+    {
+        "Name":  "Microsoft .NET Host - 10.0.9 (x64)",
+        "Version":  "80.36.53633"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.61030",
+        "Version":  "11.0.61030"
+    },
+    {
+        "Name":  "Intel(R) Computing Improvement Program",
+        "Version":  "2.4.10888"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2022 X64 Additional Runtime - 14.50.35710",
+        "Version":  "14.50.35710"
+    },
+    {
+        "Name":  "GitHub CLI",
+        "Version":  "2.91.0"
+    },
+    {
+        "Name":  "Microsoft Windows Desktop Runtime - 8.0.28 (x64)",
+        "Version":  "64.112.53617"
+    },
+    {
+        "Name":  "Microsoft Windows Desktop Runtime - 8.0.28 (x64)",
+        "Version":  "8.0.28.36119"
+    },
+    {
+        "Name":  "Radmin VPN 2.0.9",
+        "Version":  "2.0.4899.9"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.4148",
+        "Version":  "9.0.30729.4148"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2013 x86 Additional Runtime - 12.0.40664",
+        "Version":  "12.0.40664"
+    },
+    {
+        "Name":  "Microsoft .NET Host FX Resolver - 10.0.5 (x64)",
+        "Version":  "80.20.50175"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2012 x86 Minimum Runtime - 11.0.61030",
+        "Version":  "11.0.61030"
+    },
+    {
+        "Name":  "vs_CoreEditorFonts",
+        "Version":  "17.7.40001"
+    },
+    {
+        "Name":  "Microsoft Update Health Tools",
+        "Version":  "5.72.0.0"
+    },
+    {
+        "Name":  "Python Launcher",
+        "Version":  "3.12.2150.0"
+    },
+    {
+        "Name":  "Microsoft Windows Desktop Runtime - 10.0.9 (x64)",
+        "Version":  "80.36.53633"
+    },
+    {
+        "Name":  "Microsoft Windows Desktop Targeting Pack - 9.0.17 (x64)",
+        "Version":  "72.68.53601"
+    },
+    {
+        "Name":  "Microsoft ASP.NET Core 9.0.17 Targeting Pack (x64)",
+        "Version":  "9.0.17.26269"
+    },
+    {
+        "Name":  "Epic Games Launcher",
+        "Version":  "1.3.93.0"
+    },
+    {
+        "Name":  "Malwarebytes version 5.5.2.242",
+        "Version":  "5.5.2.242"
+    },
+    {
+        "Name":  "Microsoft .NET Host FX Resolver - 10.0.9 (x64)",
+        "Version":  "80.36.53633"
+    },
+    {
+        "Name":  "Microsoft .NET Runtime - 8.0.28 (x86)",
+        "Version":  "64.112.53549"
+    },
+    {
+        "Name":  "Microsoft .NET Targeting Pack - 9.0.17 (x64)",
+        "Version":  "72.68.53536"
+    },
+    {
+        "Name":  "Microsoft XNA Framework Redistributable 4.0 Refresh",
+        "Version":  "4.0.30901.0"
+    },
+    {
+        "Name":  "Microsoft .NET AppHost Pack - 8.0.28 (x64)",
+        "Version":  "64.112.53549"
+    },
+    {
+        "Name":  "Atlas Toolbox version 0.1.12",
+        "Version":  "0.1.12"
+    },
+    {
+        "Name":  "Microsoft .NET Host - 9.0.17 (x64)",
+        "Version":  "72.68.53536"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.17",
+        "Version":  "9.0.30729"
+    },
+    {
+        "Name":  "Mumble Server",
+        "Version":  "1.5.735"
+    },
+    {
+        "Name":  "Microsoft .NET Runtime - 6.0.36 (x64)",
+        "Version":  "48.144.23141"
+    },
+    {
+        "Name":  "Chrome Remote Desktop Host",
+        "Version":  "146.0.7680.5"
+    },
+    {
+        "Name":  "iot_manager version 0.1.6",
+        "Version":  "0.1.6"
+    },
+    {
+        "Name":  "Microsoft .NET Host FX Resolver - 8.0.28 (x64)",
+        "Version":  "64.112.53549"
+    },
+    {
+        "Name":  "Microsoft .NET Runtime - 9.0.17 (x64)",
+        "Version":  "72.68.53536"
+    },
+    {
+        "Name":  "Microsoft.NET.Workload.Mono.Toolchain.net8.Manifest (x64)",
+        "Version":  "72.0.53536"
+    },
+    {
+        "Name":  "Microsoft.NET.Workload.Emscripten.net8.Manifest (x64)",
+        "Version":  "72.56.53443"
+    },
+    {
+        "Name":  "Microsoft .NET AppHost Pack - 9.0.17 (x64)",
+        "Version":  "72.68.53536"
+    },
+    {
+        "Name":  "PowerShell 7-x64",
+        "Version":  "7.6.3.0"
+    },
+    {
+        "Name":  "Microsoft .NET Host FX Resolver - 9.0.17 (x64)",
+        "Version":  "72.68.53536"
+    },
+    {
+        "Name":  "Windows PC Health Check",
+        "Version":  "3.9.2402.14001"
+    },
+    {
+        "Name":  "Python 3.11.4 Core Interpreter (64-bit)",
+        "Version":  "3.11.4150.0"
+    },
+    {
+        "Name":  "Python 3.11.4 Add to Path (64-bit)",
+        "Version":  "3.11.4150.0"
+    },
+    {
+        "Name":  "FMTweak Match Engine Manager version 0.1",
+        "Version":  "0.1"
+    },
+    {
+        "Name":  "Python 3.11.4 Tcl/Tk Support (64-bit)",
+        "Version":  "3.11.4150.0"
+    },
+    {
+        "Name":  "Python 3.11.4 Test Suite (64-bit)",
+        "Version":  "3.11.4150.0"
+    },
+    {
+        "Name":  "Microsoft Teams Meeting Add-in for Microsoft Office",
+        "Version":  "1.26.2603"
+    },
+    {
+        "Name":  "Python 3.12.2 Standard Library (64-bit)",
+        "Version":  "3.12.2150.0"
+    },
+    {
+        "Name":  "oneAPI Level Zero",
+        "Version":  "1.24.0"
+    },
+    {
+        "Name":  "Python 3.11.4 Development Libraries (64-bit)",
+        "Version":  "3.11.4150.0"
+    },
+    {
+        "Name":  "Python 3.12.2 Executables (64-bit)",
+        "Version":  "3.12.2150.0"
+    },
+    {
+        "Name":  "Python 3.12.2 Test Suite (64-bit)",
+        "Version":  "3.12.2150.0"
+    },
+    {
+        "Name":  "Python 3.12.2 Tcl/Tk Support (64-bit)",
+        "Version":  "3.12.2150.0"
+    },
+    {
+        "Name":  "Python 3.12.2 Documentation (64-bit)",
+        "Version":  "3.12.2150.0"
+    },
+    {
+        "Name":  "Python 3.11.4 Executables (64-bit)",
+        "Version":  "3.11.4150.0"
+    },
+    {
+        "Name":  "Python 3.12.2 Add to Path (64-bit)",
+        "Version":  "3.12.2150.0"
+    },
+    {
+        "Name":  "Python 3.11.4 Documentation (64-bit)",
+        "Version":  "3.11.4150.0"
+    },
+    {
+        "Name":  "Python 3.12.2 pip Bootstrap (64-bit)",
+        "Version":  "3.12.2150.0"
+    },
+    {
+        "Name":  "Python 3.12.2 Development Libraries (64-bit)",
+        "Version":  "3.12.2150.0"
+    },
+    {
+        "Name":  "Python 3.12.2 Core Interpreter (64-bit)",
+        "Version":  "3.12.2150.0"
+    },
+    {
+        "Name":  "Python 3.11.4 Standard Library (64-bit)",
+        "Version":  "3.11.4150.0"
+    },
+    {
+        "Name":  "Python 3.11.4 pip Bootstrap (64-bit)",
+        "Version":  "3.11.4150.0"
+    },
+    {
+        "Name":  "Python 3.11.4 Utility Scripts (64-bit)",
+        "Version":  "3.11.4150.0"
+    },
+    {
+        "Name":  "Antigravity 2.1.4",
+        "Version":  "2.1.4"
+    },
+    {
+        "Name":  "Blitz",
+        "Version":  "2.1.591"
+    },
+    {
+        "Name":  "Uninstall Lunar Client",
+        "Version":  "3.5.22-ow"
+    },
+    {
+        "Name":  "Chrome Remote Desktop",
+        "Version":  "1.0"
+    },
+    {
+        "Name":  "BandLab",
+        "Version":  "1.0"
+    },
+    {
+        "Name":  "Photopea",
+        "Version":  "1.0"
+    },
+    {
+        "Name":  "KYSONA Space Series Driver 2.1.94",
+        "Version":  "2.1.94"
+    },
+    {
+        "Name":  "zoxide",
+        "Version":  "0.9.9"
+    },
+    {
+        "Name":  "RipGrep MSVC",
+        "Version":  "15.1.0"
+    },
+    {
+        "Name":  "Discord",
+        "Version":  "1.0.9243"
+    },
+    {
+        "Name":  "eza",
+        "Version":  "0.23.4"
+    },
+    {
+        "Name":  "MstyStudio 2.8.3",
+        "Version":  "2.8.3"
+    },
+    {
+        "Name":  "fastfetch",
+        "Version":  "2.64.2"
+    },
+    {
+        "Name":  "Fishstrap",
+        "Version":  "3.0.1.0"
+    },
+    {
+        "Name":  "lazygit",
+        "Version":  "0.62.2"
+    },
+    {
+        "Name":  "fzf",
+        "Version":  "0.73.1"
+    },
+    {
+        "Name":  "LINE",
+        "Version":  "9.9.0.3633"
+    },
+    {
+        "Name":  "MetaTFT",
+        "Version":  "0.2.723"
+    },
+    {
+        "Name":  "Prism Launcher",
+        "Version":  "10.0.5"
+    },
+    {
+        "Name":  "League of Legends",
+        "Version":  null
+    },
+    {
+        "Name":  "Riot Client ",
+        "Version":  null
+    },
+    {
+        "Name":  "VALORANT",
+        "Version":  null
+    },
+    {
+        "Name":  "Fast Node Manager",
+        "Version":  "1.37.1"
+    },
+    {
+        "Name":  "bat",
+        "Version":  "0.26.1"
+    },
+    {
+        "Name":  "Spotify",
+        "Version":  "1.2.92.148.g882cc571"
+    },
+    {
+        "Name":  "Python 3.11.4 (64-bit)",
+        "Version":  "3.11.4150.0"
+    },
+    {
+        "Name":  "Ollama version 0.30.10",
+        "Version":  "0.30.10"
+    },
+    {
+        "Name":  "Antigravity IDE (User)",
+        "Version":  "2.0.4"
+    },
+    {
+        "Name":  "Python 3.12.2 (64-bit)",
+        "Version":  "3.12.2150.0"
+    },
+    {
+        "Name":  "AnyDesk",
+        "Version":  "ad 9.7.4"
+    },
+    {
+        "Name":  "Bandicam MPEG-1 Decoder",
+        "Version":  null
+    },
+    {
+        "Name":  "Brave",
+        "Version":  "149.1.91.180"
+    },
+    {
+        "Name":  "Driver Booster 13",
+        "Version":  "13.1.0"
+    },
+    {
+        "Name":  "MathType 7",
+        "Version":  "7.4.4"
+    },
+    {
+        "Name":  "Epic Pen",
+        "Version":  "v3.12.161.0"
+    },
+    {
+        "Name":  "Google Chrome",
+        "Version":  "145.0.7632.117"
+    },
+    {
+        "Name":  "Garena (remove only)",
+        "Version":  "2.0.1909.2618"
+    },
+    {
+        "Name":  "Maono Link 3.8.33",
+        "Version":  "3.8.33"
+    },
+    {
+        "Name":  "Microsoft Edge",
+        "Version":  "149.0.4022.80"
+    },
+    {
+        "Name":  "Mudfish Cloud VPN v6.1.3",
+        "Version":  "6.1.3"
+    },
+    {
+        "Name":  "NG_Regens Manager 26",
+        "Version":  "0.9.4"
+    },
+    {
+        "Name":  "OBS Studio",
+        "Version":  "30.2.3"
+    },
+    {
+        "Name":  "OpenAL",
+        "Version":  null
+    },
+    {
+        "Name":  "Overwolf",
+        "Version":  "0.304.0.11"
+    },
+    {
+        "Name":  "Parsec",
+        "Version":  "150-103a"
+    },
+    {
+        "Name":  "Rainmeter",
+        "Version":  "4.5.20"
+    },
+    {
+        "Name":  "Rockstar Games Launcher",
+        "Version":  "1.0.105.2733"
+    },
+    {
+        "Name":  "Rockstar Games SDK",
+        "Version":  "2.4.0.194"
+    },
+    {
+        "Name":  "Steam",
+        "Version":  "2.10.91.91"
+    },
+    {
+        "Name":  "Voicemeeter, The Virtual Mixing Console",
+        "Version":  null
+    },
+    {
+        "Name":  "WinSCP 6.5.3",
+        "Version":  "6.5.3"
+    },
+    {
+        "Name":  "Nexus",
+        "Version":  null
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.40664",
+        "Version":  "12.0.40664.0"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.30501",
+        "Version":  "12.0.30501.0"
+    },
+    {
+        "Name":  "Microsoft Windows Desktop Runtime 10.0.9 (x64)",
+        "Version":  "10.0.9.50000"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2015-2022 Redistributable (x86) - 14.44.35211",
+        "Version":  "14.44.35211.0"
+    },
+    {
+        "Name":  "Darmoshark Mouse version 1.6.5",
+        "Version":  "1.6.5"
+    },
+    {
+        "Name":  "Windows 11 Installation Assistant",
+        "Version":  "1.4.19041.6448"
+    },
+    {
+        "Name":  "Microsoft ASP.NET Core 9.0.17 - Shared Framework (x64)",
+        "Version":  "9.0.17.26269"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.61030",
+        "Version":  "11.0.61030.0"
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.291.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.289.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.276.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.274.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Acer Incorporated SoftwareComponent Driver Update (1.0.19.3)",
+        "Version":  null
+    },
+    {
+        "Name":  "9PLJQ12FQ3CV-MicrosoftCorporationII.WinAppRuntime.Main.1.8",
+        "Version":  null
+    },
+    {
+        "Name":  "9NKRJ3SJ9SDG-Microsoft.WindowsAppRuntime.1.8",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.266.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.254.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.252.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.206.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.199.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.193.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.188.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.174.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.158.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "LetsView V1.3.7",
+        "Version":  "1.3.7"
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.151.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.123.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.105.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.86.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.79.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.70.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.51.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Windows Malicious Software Removal Tool x64 - v5.142 (KB890830)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-06 Security Update (KB5094126) (26200.8655)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.39.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-06 .NET 9.0.17 Security Update for x64 Client (KB5097150)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-06 .NET 8.0.28 Security Update for x64 Client (KB5097149)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-06 .NET 10.0.9 Security Update for x64 Client (KB5097148)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.23.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Update for Microsoft Defender Antivirus antimalware platform - KB4052623 (Version 4.18.26050.15) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.453.7.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Microsoft ASP.NET Core 7.0.20 - Shared Framework (x64)",
+        "Version":  "7.0.20.24269"
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.326.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.308.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.297.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.288.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.282.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Microsoft Corporation AudioProcessingObject Driver Update (1.0.3.56670)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.280.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.261.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.220.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.214.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.193.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Acer Incorporated SoftwareComponent Driver Update (1.4.40.1038)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.192.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.185.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.177.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.162.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.144.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.128.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Acer Incorporated Extension Driver Update (1.0.0.3016)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.114.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.93.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Microsoft .NET SDK 8.0.422 (x64)",
+        "Version":  "8.4.2226.27003"
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.92.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.76.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.71.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.62.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.55.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.44.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.29.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Update for Microsoft Defender Antivirus antimalware platform - KB4052623 (Version 4.18.26040.7) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.451.27.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.696.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.680.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.678.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.662.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.659.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.647.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.639.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Windows Malicious Software Removal Tool x64 - v5.141 (KB890830)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-05 Security Update (KB5089549) (26200.8457)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-05 .NET Framework Security Update (KB5087051)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-05 .NET 9.0.16 Security Update for x64 Client (KB5093448)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.629.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-05 .NET 8.0.27 Security Update for x64 Client (KB5093447)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-05 .NET 10.0.8 Security Update for x64 Client (KB5093446)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.617.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Composer - PHP Dependency Manager",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.602.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.595.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.580.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.559.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.549.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.540.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.538.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.531.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.523.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.498.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.459.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.438.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Update for Windows Security platform - KB5007651 (Version 10.0.29554.1001)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.398.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.396.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.384.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.367.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.363.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.357.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.353.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.343.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.341.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.337.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Acer Incorporated SoftwareComponent Driver Update (1.3.24.1023)",
+        "Version":  null
+    },
+    {
+        "Name":  "Acer Incorporated SoftwareComponent Driver Update (1.3.29.1027)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.325.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.324.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.312.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.307.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Update for Microsoft Defender Antivirus antimalware platform - KB4052623 (Version 4.18.26030.3011) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.449.296.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Microsoft Windows Desktop Runtime 10.0.5 (x64)",
+        "Version":  "10.0.5.50000"
+    },
+    {
+        "Name":  "Visual Studio Client Detector Utility",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-04 .NET 10.0.7 Security Update for x64 Client (KB5091596)",
+        "Version":  null
+    },
+    {
+        "Name":  "Acer Incorporated SoftwareComponent Driver Update (1.0.19.0)",
+        "Version":  null
+    },
+    {
+        "Name":  "ULIC Tek Inc. SoftwareComponent Driver Update (0.464.0.0)",
+        "Version":  null
+    },
+    {
+        "Name":  "ULIC Tek Inc. SoftwareComponent Driver Update (1.0.274.0)",
+        "Version":  null
+    },
+    {
+        "Name":  "Windows Malicious Software Removal Tool x64 - v5.140 (KB890830)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-04 Security Update (KB5083769) (26200.8246)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-04 .NET Framework Security Update (KB5082417)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-04 .NET 9.0.15 Security Update for x64 Client (KB5086097)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-04 .NET 8.0.26 Security Update for x64 Client (KB5086096)",
+        "Version":  null
+    },
+    {
+        "Name":  "Realtek Ethernet Controller Driver",
+        "Version":  "10.56.119.2022"
+    },
+    {
+        "Name":  "2026-04 .NET 10.0.6 Security Update for x64 Client (KB5086095)",
+        "Version":  null
+    },
+    {
+        "Name":  "Microsoft Corporation AudioProcessingObject Driver Update (10.0.26100.6710)",
+        "Version":  null
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.40664",
+        "Version":  "12.0.40664.0"
+    },
+    {
+        "Name":  "ULIC Tek Inc. Extension Driver Update (0.464.0.0)",
+        "Version":  null
+    },
+    {
+        "Name":  "ULIC Tek Inc. Extension Driver Update (1.0.274.0)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.447.211.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.447.206.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Acer Incorporated Extension Driver Update (1.0.19.0)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.447.196.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.447.194.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.447.189.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.447.187.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.447.177.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Update for Microsoft Defender Antivirus antimalware platform - KB4052623 (Version 4.18.26020.6) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.447.166.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Intel Corporation - Display - 31.0.101.4032",
+        "Version":  null
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2012 Redistributable (x64) - 11.0.60610",
+        "Version":  "11.0.60610.1"
+    },
+    {
+        "Name":  "9MV0B5HZVK9Z-Microsoft.GamingApp",
+        "Version":  null
+    },
+    {
+        "Name":  "9WZDNCRFJ3WL-26720RandomSaladGamesLLC.HeartsDeluxe",
+        "Version":  null
+    },
+    {
+        "Name":  "9WZDNCRFJBMP-MICROSOFT.WINDOWSSTORE",
+        "Version":  null
+    },
+    {
+        "Name":  "9WZDNCRDKRDS-26720RandomSaladGamesLLC.SimpleMahjong",
+        "Version":  null
+    },
+    {
+        "Name":  "9MWPM2CQNLHN-Microsoft.GamingServices",
+        "Version":  null
+    },
+    {
+        "Name":  "9WZDNCRFJ3MB-Evernote.Evernote",
+        "Version":  null
+    },
+    {
+        "Name":  "9PLFNLNT3G5G-AppUp.IntelGraphicsExperience",
+        "Version":  null
+    },
+    {
+        "Name":  "9WZDNCRFJ3GM-26720RandomSaladGamesLLC.Spades",
+        "Version":  null
+    },
+    {
+        "Name":  "9WZDNCRDKRDT-26720RandomSaladGamesLLC.SimpleSpiderSolitaire",
+        "Version":  null
+    },
+    {
+        "Name":  "9WZDNCRD1HKW-Microsoft.XboxIdentityProvider",
+        "Version":  null
+    },
+    {
+        "Name":  "9P0XT13FBVP4-AcerIncorporated.AcerPurifiedVoiceConsoleR",
+        "Version":  null
+    },
+    {
+        "Name":  "9NBLGGH537C2-Microsoft.XboxGameOverlay",
+        "Version":  null
+    },
+    {
+        "Name":  "9WZDNCRFJ3TT-26720RandomSaladGamesLLC.SimpleSolitaire",
+        "Version":  null
+    },
+    {
+        "Name":  "9WZDNCRFHVN5-MICROSOFT.WINDOWSCALCULATOR",
+        "Version":  null
+    },
+    {
+        "Name":  "9NBLGGH4NNS1-Microsoft.DesktopAppInstaller",
+        "Version":  null
+    },
+    {
+        "Name":  "Microsoft Visual C++ v14 Redistributable (x64) - 14.50.35710",
+        "Version":  "14.50.35710.0"
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.445.529.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.445.528.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-03 Security Update (KB5079473) (26200.8037)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-03 .NET 9.0.14 Security Update for x64 Client (KB5081278)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-03 .NET 8.0.25 Security Update for x64 Client (KB5081277)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-03 .NET 10.0.4 Security Update for x64 Client (KB5081276)",
+        "Version":  null
+    },
+    {
+        "Name":  "Update for Windows Security platform - KB5007651 (Version 10.0.29510.1001)",
+        "Version":  null
+    },
+    {
+        "Name":  "Acer Incorporated SoftwareComponent Driver Update (2.0.0.3034)",
+        "Version":  null
+    },
+    {
+        "Name":  "9NT9VKD8QCW7-ULICTekInc.AcerSense5.0",
+        "Version":  null
+    },
+    {
+        "Name":  "9NXVKMG8GMTZ-C27EB4BA.DropboxOEM",
+        "Version":  null
+    },
+    {
+        "Name":  "9NZKPSTSNW4P-Microsoft.XboxGamingOverlay",
+        "Version":  null
+    },
+    {
+        "Name":  "9N8MHTPHNGVV-Microsoft.Windows.DevHome",
+        "Version":  null
+    },
+    {
+        "Name":  "Acer Incorporated Driver Update (1.0.0.3014)",
+        "Version":  null
+    },
+    {
+        "Name":  "Acer Incorporated Driver Update (1.0.0.3020)",
+        "Version":  null
+    },
+    {
+        "Name":  "Acer Incorporated Driver Update (1.0.0.6)",
+        "Version":  null
+    },
+    {
+        "Name":  "H.264 Encoder",
+        "Version":  null
+    },
+    {
+        "Name":  "Windows 11, version 25H2",
+        "Version":  null
+    },
+    {
+        "Name":  "9NTXGKQ8P7N0-MicrosoftWindows.CrossDevice",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-02 Security Update (KB5077181) (26100.7840)",
+        "Version":  null
+    },
+    {
+        "Name":  "Windows Malicious Software Removal Tool x64 - v5.139 (KB890830)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-02 .NET 9.0.13 Security Update for x64 Client (KB5077864)",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-02 .NET 8.0.24 Security Update for x64 Client (KB5077863)",
+        "Version":  null
+    },
+    {
+        "Name":  "Intel? Driver \u0026 Support Assistant",
+        "Version":  "26.1.0.2"
+    },
+    {
+        "Name":  "9N4WGH0Z6VHQ-Microsoft.HEVCVideoExtension",
+        "Version":  null
+    },
+    {
+        "Name":  "9MVZQVXJBQ9V-Microsoft.AV1VideoExtension",
+        "Version":  null
+    },
+    {
+        "Name":  "9NBLGGH5R558-Microsoft.Todos",
+        "Version":  null
+    },
+    {
+        "Name":  "9MZ95KL8MR0L-Microsoft.ScreenSketch",
+        "Version":  null
+    },
+    {
+        "Name":  "9P7BP5VNWKX5-MicrosoftCorporationII.QuickAssist",
+        "Version":  null
+    },
+    {
+        "Name":  "2026-02 .NET 10.0.3 Security Update for x64 Client (KB5077862)",
+        "Version":  null
+    },
+    {
+        "Name":  "9N7V66BG7XT8-Microsoft.WindowsAppRuntime.1.7",
+        "Version":  null
+    },
+    {
+        "Name":  "9PB1PFTHHM15-Microsoft.UI.Xaml.2.4",
+        "Version":  null
+    },
+    {
+        "Name":  "Update for Microsoft Defender Antivirus antimalware platform - KB4052623 (Version 4.18.26010.5) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "9MSSGKG348SP-MicrosoftWindows.Client.WebExperience",
+        "Version":  null
+    },
+    {
+        "Name":  "9NBLGGH4LS1F-Microsoft.StorePurchaseApp",
+        "Version":  null
+    },
+    {
+        "Name":  "9N0DX20HK701-Microsoft.WindowsTerminal",
+        "Version":  null
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2012 Redistributable (x64) - 11.0.61030",
+        "Version":  "11.0.61030.0"
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.443.753.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Update for Microsoft Defender Antivirus antimalware platform - KB4052623 (Version 4.18.25110.6) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.443.750.0) - Current Channel (Broad)",
+        "Version":  null
+    },
+    {
+        "Name":  "Microsoft Corporation Driver Update (10.0.26100.6700)",
+        "Version":  null
+    },
+    {
+        "Name":  "Windows 11, version 24H2",
+        "Version":  null
+    },
+    {
+        "Name":  "Realtek Audio Driver",
+        "Version":  "6.0.9514.1"
+    },
+    {
+        "Name":  "Microsoft ASP.NET Core 8.0.28 - Shared Framework (x86)",
+        "Version":  "8.0.28.26269"
+    },
+    {
+        "Name":  "Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.30501",
+        "Version":  "12.0.30501.0"
+    },
+    {
+        "Name":  "ExchangeOnlineManagement",
+        "Version":  "3.9.0"
+    },
+    {
+        "Name":  "FXPSYaml",
+        "Version":  "1.0.3"
+    },
+    {
+        "Name":  "PSReadLine",
+        "Version":  "2.4.5"
+    },
+    {
+        "Name":  "Terminal-Icons",
+        "Version":  "0.11.0"
+    },
+    {
+        "Name":  "z",
+        "Version":  "1.1.14"
+    },
+    {
+        "Name":  "PSWindowsUpdate",
+        "Version":  "2.2.1.5"
+    }
+]

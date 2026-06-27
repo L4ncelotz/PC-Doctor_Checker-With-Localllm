@@ -1,0 +1,278 @@
+{
+  "total_score": 59,
+  "grade": "D — Poor",
+  "scores": {
+    "storage": 0,
+    "startup": 7,
+    "ram": 7,
+    "cpu": 10,
+    "ssd_health": 20,
+    "windows_health": 10,
+    "security": 5
+  },
+  "issues": [
+    "🔴 C:\\ มีพื้นที่ว่างเหลือแค่ 7.1% (วิกฤต!)",
+    "🟡 Startup items มี 24 รายการ (มากกว่าปกติ)",
+    "🟡 RAM ใช้งาน 83.9% (สูง)",
+    "🟡 Services ที่ควรตรวจสอบ: DiagTrack, WSearch"
+  ],
+  "summary": {
+    "system": {
+      "cpu_pct": 18.7,
+      "ram_total_gb": 16.9,
+      "ram_used_gb": 14.2,
+      "ram_free_gb": 2.7,
+      "ram_pct": 83.9,
+      "cpu_count": 12
+    },
+    "disks": [
+      {
+        "drive": "C:\\",
+        "fstype": "NTFS",
+        "total_gb": 230.85,
+        "used_gb": 214.48,
+        "free_gb": 16.37,
+        "free_pct": 7.1,
+        "status": "critical"
+      },
+      {
+        "drive": "D:\\",
+        "fstype": "NTFS",
+        "total_gb": 279.9,
+        "used_gb": 224.73,
+        "free_gb": 55.17,
+        "free_pct": 19.7,
+        "status": "warning"
+      }
+    ],
+    "temp": {
+      "total_size_gb": 2.45,
+      "file_count": 1297
+    },
+    "downloads": {
+      "old_count": 5,
+      "old_size_gb": 0.01,
+      "top_files": [
+        {
+          "name": "geek.exe",
+          "path": "C:\\Users\\Acer\\Downloads\\geek\\geek.exe",
+          "size_mb": 7.53,
+          "age_days": 215
+        },
+        {
+          "name": "VBANTalkie.exe",
+          "path": "C:\\Users\\Acer\\Downloads\\VBANTalkie_v1006\\VBANTalkie.exe",
+          "size_mb": 2.38,
+          "age_days": 1346
+        },
+        {
+          "name": "DNSBench.exe",
+          "path": "C:\\Users\\Acer\\Downloads\\DNSBench.exe",
+          "size_mb": 0.17,
+          "age_days": 825
+        },
+        {
+          "name": "NZTS App.exe",
+          "path": "C:\\Users\\Acer\\Downloads\\NZTS_APP_V0.X.1\\NZTS App.exe",
+          "size_mb": 0.16,
+          "age_days": 357
+        },
+        {
+          "name": "Aimgud Routines.zip",
+          "path": "C:\\Users\\Acer\\Downloads\\Aim\\Aimgud Routines.zip",
+          "size_mb": 0.0,
+          "age_days": 198
+        }
+      ]
+    },
+    "startup": {
+      "count": 24,
+      "items": [
+        "Ollama",
+        "Rainmeter",
+        "usr_manage_browser",
+        "OneDrive",
+        "Microsoft.Lists",
+        "CCXProcess",
+        "NeXuS",
+        "Discord",
+        "Steam",
+        "EpicGamesLauncher",
+        "Figma Agent",
+        "Free Download Manager",
+        "Docker Desktop",
+        "Adobe Acrobat Synchronizer",
+        "Lunar Client",
+        "Overwolf",
+        "Spotify",
+        "Parsec.App.0",
+        "RobloxPlayerBeta",
+        "AnyDesk",
+        "Tailscale",
+        "SecurityHealth",
+        "RtkAudUService",
+        "MTPW"
+      ]
+    },
+    "apps": {
+      "count": 270,
+      "top_big": [
+        {
+          "name": "League of Legends",
+          "version": null,
+          "publisher": "Riot Games, Inc",
+          "size_mb": 37375.9
+        },
+        {
+          "name": "VALORANT",
+          "version": null,
+          "publisher": "Riot Games, Inc",
+          "size_mb": 29905.9
+        },
+        {
+          "name": "Docker Desktop",
+          "version": "4.52.0",
+          "publisher": "Docker Inc.",
+          "size_mb": 3138.9
+        },
+        {
+          "name": "Ollama version 0.30.10",
+          "version": "0.30.10",
+          "publisher": "Ollama",
+          "size_mb": 3084.5
+        },
+        {
+          "name": "Microsoft Edge",
+          "version": "149.0.4022.80",
+          "publisher": "Microsoft Corporation",
+          "size_mb": 2657.6
+        },
+        {
+          "name": "Microsoft Edge WebView2 Runtime",
+          "version": "149.0.4022.80",
+          "publisher": "Microsoft Corporation",
+          "size_mb": 1993.8
+        },
+        {
+          "name": "Antigravity IDE (User)",
+          "version": "2.0.4",
+          "publisher": "Google",
+          "size_mb": 1027.0
+        },
+        {
+          "name": "Microsoft .NET SDK 8.0.422 (x64)",
+          "version": "8.4.2226.27003",
+          "publisher": "Microsoft Corporation",
+          "size_mb": 933.9
+        },
+        {
+          "name": "MstyStudio 2.8.3",
+          "version": "2.8.3",
+          "publisher": "hello@msty.ai",
+          "size_mb": 847.9
+        },
+        {
+          "name": "Epic Online Services",
+          "version": "4.3.0",
+          "publisher": "Epic Games, Inc.",
+          "size_mb": 732.8
+        },
+        {
+          "name": "Streamlabs Desktop 1.13.1",
+          "version": "1.13.1",
+          "publisher": "General Workings, Inc.",
+          "size_mb": 602.5
+        },
+        {
+          "name": "MySQL Server 9.0",
+          "version": "9.0.0",
+          "publisher": "Oracle Corporation",
+          "size_mb": 593.7
+        },
+        {
+          "name": "Microsoft OneDrive",
+          "version": "26.098.0524.0004",
+          "publisher": "Microsoft Corporation",
+          "size_mb": 549.7
+        },
+        {
+          "name": "Fishstrap",
+          "version": "3.0.1.0",
+          "publisher": "returnrqt",
+          "size_mb": 527.2
+        },
+        {
+          "name": "Antigravity 2.1.4",
+          "version": "2.1.4",
+          "publisher": "Google",
+          "size_mb": 497.6
+        },
+        {
+          "name": "Brave",
+          "version": "149.1.91.180",
+          "publisher": "Brave Software Inc",
+          "size_mb": 496.3
+        },
+        {
+          "name": "Windows Subsystem for Linux",
+          "version": "2.2.4.0",
+          "publisher": "Microsoft Corporation",
+          "size_mb": 460.1
+        },
+        {
+          "name": "MySQL Shell",
+          "version": "9.0.0",
+          "publisher": "Oracle Corporation",
+          "size_mb": 441.9
+        },
+        {
+          "name": "Microsoft .NET Toolset 8.0.422 (x64)",
+          "version": "32.15.38875",
+          "publisher": "Microsoft Corporation",
+          "size_mb": 392.7
+        },
+        {
+          "name": "Uninstall Lunar Client",
+          "version": "3.5.22-ow",
+          "publisher": "Moonsworth LLC",
+          "size_mb": 385.5
+        }
+      ]
+    },
+    "events": {
+      "error_count": 0,
+      "warning_count": 0,
+      "top_error_ids": [],
+      "most_recent_crash": null,
+      "days_scanned": 7
+    },
+    "smart": {
+      "drives": [
+        {
+          "model": "NVMe Micron_2450_MTFDKBA512TFK",
+          "media_type": "SSD",
+          "size_gb": 512.1,
+          "health_status": "Healthy",
+          "operational_status": "OK"
+        }
+      ],
+      "has_unhealthy": false
+    },
+    "services": {
+      "running_count": 138,
+      "suspicious": [
+        {
+          "name": "DiagTrack",
+          "display_name": "Connected User Experiences and Telemetry",
+          "start_type": "2"
+        },
+        {
+          "name": "WSearch",
+          "display_name": "Windows Search",
+          "start_type": "2"
+        }
+      ]
+    }
+  },
+  "scanned_at": "2026-06-27T20:48:27"
+}

@@ -1,0 +1,98 @@
+[
+    {
+        "Name":  "Ollama",
+        "Command":  "Ollama.lnk"
+    },
+    {
+        "Name":  "Rainmeter",
+        "Command":  "Rainmeter.lnk"
+    },
+    {
+        "Name":  "usr_manage_browser",
+        "Command":  "usr_manage_browser.lnk"
+    },
+    {
+        "Name":  "OneDrive",
+        "Command":  "\"C:\\Program Files\\Microsoft OneDrive\\OneDrive.exe\" /background"
+    },
+    {
+        "Name":  "Microsoft.Lists",
+        "Command":  "C:\\Program Files\\Microsoft OneDrive\\26.098.0524.0004\\OneDrive.Sync.Service.exe"
+    },
+    {
+        "Name":  "CCXProcess",
+        "Command":  "C:\\Program Files (x86)\\Adobe\\Adobe Creative Cloud Experience\\CCXProcess.exe"
+    },
+    {
+        "Name":  "NeXuS",
+        "Command":  "C:\\Program Files (x86)\\Winstep\\Nexus.exe autostart"
+    },
+    {
+        "Name":  "Discord",
+        "Command":  "\"C:\\Users\\Acer\\AppData\\Local\\Discord\\Update.exe\" --processStart Discord.exe"
+    },
+    {
+        "Name":  "Steam",
+        "Command":  "D:\\Steam\\steam.exe -silent"
+    },
+    {
+        "Name":  "EpicGamesLauncher",
+        "Command":  "\"D:\\Epic games\\Epic Games\\Launcher\\Portal\\Binaries\\Win64\\EpicGamesLauncher.exe\" -silent -launchcontext=boot"
+    },
+    {
+        "Name":  "Figma Agent",
+        "Command":  "C:\\Users\\Acer\\AppData\\Local\\FigmaAgent\\figma_agent.exe"
+    },
+    {
+        "Name":  "Free Download Manager",
+        "Command":  "C:\\Program Files\\Softdeluxe\\Free Download Manager\\fdm.exe --hidden"
+    },
+    {
+        "Name":  "Docker Desktop",
+        "Command":  "C:\\Program Files\\Docker\\Docker\\Docker Desktop.exe"
+    },
+    {
+        "Name":  "Adobe Acrobat Synchronizer",
+        "Command":  "\"C:\\Program Files\\Adobe\\Acrobat DC\\Acrobat\\AdobeCollabSync.exe\""
+    },
+    {
+        "Name":  "Lunar Client",
+        "Command":  "\"C:\\Users\\Acer\\AppData\\Local\\Programs\\Lunar Client\\Lunar Client.exe\" --hidden"
+    },
+    {
+        "Name":  "Overwolf",
+        "Command":  "D:\\overwolf\\OverwolfLauncher.exe -overwolfsilent"
+    },
+    {
+        "Name":  "Spotify",
+        "Command":  "C:\\Users\\Acer\\AppData\\Roaming\\Spotify\\Spotify.exe --autostart --minimized"
+    },
+    {
+        "Name":  "Parsec.App.0",
+        "Command":  "C:\\Program Files\\Parsec\\parsecd.exe app_silent=1"
+    },
+    {
+        "Name":  "RobloxPlayerBeta",
+        "Command":  "\"C:\\Users\\Acer\\AppData\\Local\\Fishstrap\\Versions\\version-1a951716f19e4638\\RobloxPlayerBeta.exe\" --launch-to-tray"
+    },
+    {
+        "Name":  "AnyDesk",
+        "Command":  "C:\\PROGRA~2\\AnyDesk\\AnyDesk.exe  --control"
+    },
+    {
+        "Name":  "Tailscale",
+        "Command":  "C:\\PROGRA~1\\Tailscale\\tailscale-ipn.exe "
+    },
+    {
+        "Name":  "SecurityHealth",
+        "Command":  "%windir%\\system32\\SecurityHealthSystray.exe"
+    },
+    {
+        "Name":  "RtkAudUService",
+        "Command":  "\"C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\realtekservice.inf_amd64_9b2689b4e3586127\\RtkAudUService64.exe\" -background"
+    },
+    {
+        "Name":  "MTPW",
+        "Command":  "\"C:\\Program Files\\MiniTool Partition Wizard 12\\updatechecker.exe\""
+    }
+]
